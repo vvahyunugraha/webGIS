@@ -58,7 +58,7 @@ const useMapFrontpageStatic = () => {
         =========================
         */
 
-        // ✅ MARKER DENGAN LABEL BERBEDA
+        //  MARKER DENGAN LABEL BERBEDA
         const markerLayer = L.layerGroup();
 
         const locations = [
@@ -88,7 +88,7 @@ const useMapFrontpageStatic = () => {
                 .addTo(markerLayer);
         });
 
-        // ✅ CUSTOM ICON (TETAP ADA)
+        //  CUSTOM ICON 
         const markerLayerCustom = L.layerGroup();
 
         const customIcon = L.icon({
